@@ -1,0 +1,14 @@
+{
+  "name": "dsh-compat-data",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "预计算的 DSH 插件兼容性数据，供 dshmarket 浏览器端直接读取",
+  "scripts": {
+    "build": "node scripts/build-compat.mjs"
+  },
+  "dependencies": {
+    "dsh-plugin-catalog": "latest",
+    "dshmarket": "1.85.0"
+  }
+}
