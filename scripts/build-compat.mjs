@@ -137,8 +137,6 @@ const output = {
 }
 const outPath = path.resolve('compat.json')
 await fs.writeFile(outPath, JSON.stringify(output))
-// 目录本体原样落盘（浏览器走 gh 代理直读，绕开 jsDelivr 不可达的场景）
-await fs.copyFile(depsRequire.resolve('dsh-plugin-catalog/plugins.json'), path.resolve('catalog.json'))
 const { size } = await fs.stat(outPath)
 console.log(`完成: ${done} 条, 兼容性 ${compatible} / 不兼容 ${incompatible} / 未声明 ${undeclared} / 无法确认 ${unavailable}`)
 console.log(`产出: ${outPath} (${(size / 1024 / 1024).toFixed(2)} MB, 耗时 ${((Date.now() - startedAt) / 1000).toFixed(0)}s)`)
