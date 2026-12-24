@@ -11,7 +11,7 @@ import path from 'node:path'
 import { createRequire } from 'node:module'
 import { pathToFileURL } from 'node:url'
 
-const HOST_VERSION = '0.3.0-rc.2' // ← dsh 升级时只改这里
+const HOST_VERSION = '0.3.0-rc.4' // ← dsh 升级时只改这里
 const CONCURRENCY = Number(process.env.CONCURRENCY || 24)
 const TIMEOUT_MS = 8000
 const NPM_REGISTRY = 'https://registry.npmjs.org'
